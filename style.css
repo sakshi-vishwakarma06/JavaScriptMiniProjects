@@ -1,0 +1,27 @@
+body,html{
+    /* height: 0;
+    width: 0; */
+
+}
+body{
+    text-align: center;
+    justify-content: center;
+
+}
+h1{
+    border: 2px solid black;
+    margin-left: 300px;
+margin-right: 300px;}
+li{
+    border: 1px solid grey;
+    list-style: none;}
+ul{
+margin-left: 300px;
+margin-right: 335px;
+
+}
+
+
+.done{
+    text-decoration: line-through;
+}
